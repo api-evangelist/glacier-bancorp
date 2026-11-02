@@ -1,0 +1,63 @@
+specification: API Commons Plans
+specificationVersion: '0.1'
+schema: https://raw.githubusercontent.com/api-evangelist/interface-research/main/schema/api-commons.yml#/$defs/Plans
+provider: Glacier Bancorp
+providerId: glacier-bancorp
+created: '2026-05-04'
+# Provenance stamped 2026-08-11: this artifact was written by the API Evangelist
+# bulk sweep dated 2026-05-04, not harvested from the provider. See roadmap#35.
+method: generated
+modified: '2026-05-05'
+reconciled: false
+tags:
+  - Banking
+  - Financial Services
+description: Glacier Bancorp is a multi-bank holding company headquartered in Kalispell, Montana. It does
+  not publish a developer-facing API or commercial pricing for third-party consumers. Any API access (e.g.
+  for treasury management or fintech partnerships) is negotiated bilaterally with the relevant subsidiary
+  bank. Plans below remain as scaffold placeholders pending evidence of a public API offering.
+notes: No public developer portal or API pricing was located. Treasury services and ACH/wire functionality
+  are delivered through traditional banking channels rather than a self-service API. Mark reconciled true
+  only after confirming a published developer program.
+sources:
+  - https://www.glacierbancorp.com/
+plans:
+  - id: glacier-bancorp-custom
+    name: Custom (Bilateral)
+    type: enterprise
+    description: Any API or partner integration is negotiated directly with Glacier Bancorp or one of
+      its subsidiary banks. Contact the bank's commercial banking or treasury management group.
+    entries:
+      - label: Custom contract
+        name: custom_contract
+        type: subscription
+        metric: contract
+        limit: -1
+        timeFrame: year
+        geo: US
+        unit: 1
+        price: contact bank
+        userMultiplied: false
+    elements:
+      - name: Bilateral integration agreement
+      - name: Treasury management connectivity
+      - name: Subsidiary-bank specific terms
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units:
+  - negotiated
+  plans:
+  - name: Custom (Bilateral)
+    access: enterprise
+    model: subscription
+    model_how: derived
+    units:
+    - negotiated
+    periods:
+    - year

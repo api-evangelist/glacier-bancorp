@@ -8,6 +8,9 @@ artifacts:
   conformance/glacier-bancorp-conformance.yml:
     method: unknown
     evidence: no authorship recorded
+  eligibility/glacier-bancorp-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   finops/glacier-bancorp-finops.yml:
     method: generated
     evidence: declared in the artifact
@@ -23,7 +26,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -89,11 +92,17 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/glacier-bancorp-llms.txt:
     method: generated
     evidence: declared in the artifact
   plans/glacier-bancorp-plans-pricing.yml:
     method: generated
+    evidence: declared in the artifact
+  privacy/glacier-bancorp-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/glacier-bancorp-rate-limits.yml:
     method: generated
@@ -104,6 +113,9 @@ artifacts:
   security/glacier-bancorp-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/glacier-bancorp-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/glacier-bancorp-openid-configuration.json:
     method: unknown
     evidence: no authorship recorded
